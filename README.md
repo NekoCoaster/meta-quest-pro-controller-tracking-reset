@@ -1,12 +1,12 @@
 # Quest Pro Controller Tracking Recovery
 
 A Singularity-Magisk module that helps recover Touch Pro controller drift without
-putting the headset to sleep. Recenter with the Meta button or **Quick Controls â†’ Reset View**
+putting the headset to sleep. Recenter with the Meta button or **Quick Controls → Reset View**
 and the module restarts the controller Wi-Fi and map-sharing connection locally.
 No PC, network ADB, or internet connection is needed during use.
 
 The installed Meta-button shortcut has been tested after a fresh reboot and root
-restoration. Controller reacquisition began after roughly **5â€“10 seconds** and
+restoration. Controller reacquisition began after roughly **5–10 seconds** and
 returned the controllers to their correct positions. Both recenter routes passed
 live listener tests; the installed Quick Controls route and long-term reliability
 still need further testing. This is a least intrusive automatic tracking recovery workaround
@@ -49,7 +49,7 @@ Open this repository's **Releases** page and download
 **`QuestControllerRecovery-0.1.1.zip`** from the v0.1.1 assets. Use the module ZIP,
 not GitHub's automatically generated source-code archives.
 
-Install it through **Singularity/Magisk â†’ Modules â†’ Install from storage**, then
+Install it through **Singularity/Magisk → Modules → Install from storage**, then
 reboot when ready. The listener starts after boot completes plus 20 seconds.
 [Installation instructions](docs/INSTALL.md) include checksum verification,
 ADB installation, and removal.
@@ -58,7 +58,7 @@ ADB installation, and removal.
 
 Recenter normally. The headset completes its usual recenter first, then the module
 requests controller recovery if its safety checks pass. The controllers may drift
-briefly while reacquiring their positions. Allow about 5â€“20 seconds.
+briefly while reacquiring their positions. Allow about 5–20 seconds.
 
 There is a minimum **90-second cooldown** between recoveries. Recentring during
 that interval still works normally, but does not restart the controller connection.
